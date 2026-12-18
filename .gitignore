@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+# Real logs and generated reports stay local
+*.csv
+auth.txt
+*.log
+!sample/auth.log
+*.gz
+TODO_FOR_YOU.md
